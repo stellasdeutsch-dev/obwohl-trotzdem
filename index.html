@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Obwohl vs Trotzdem — разбор в стиле Дэна | Stellas</title>
+<title>Obwohl vs Trotzdem — немецкий без воды | Stellas</title>
 <meta name="description" content="В чём разница между obwohl и trotzdem в немецком. Короткими предложениями. С озвучкой, 3D и упором на лексику.">
 <meta property="og:title" content="OBWOHL против TROTZDEM">
 <meta property="og:description" content="Их путают все. Ты перестанешь. Разбор с озвучкой и 3D.">
@@ -132,16 +132,65 @@
   }
   .story-text p{margin-bottom:18px}
 
-  /* ---------- personas ---------- */
   .grid2{display:grid;grid-template-columns:1fr;gap:16px}
   @media(min-width:720px){.grid2{grid-template-columns:1fr 1fr}}
-  .pcard{
-    background:linear-gradient(160deg,var(--card) 0%,rgba(10,26,19,.9) 100%);
-    border:1px solid var(--line);border-radius:var(--r);padding:24px;
+
+  /* ---------- deep dive ---------- */
+  .exic{font-size:24px;display:block;margin-bottom:8px;letter-spacing:4px}
+  .deep-note{max-width:600px;margin:0 auto 26px;font-size:17px;line-height:1.75}
+  .deep-note p{margin-bottom:14px}
+  .deep-note b{color:var(--orange2)}
+  .exgrid{display:grid;grid-template-columns:1fr;gap:16px;margin-bottom:44px}
+  @media(min-width:720px){.exgrid{grid-template-columns:1fr 1fr}.exgrid.three{grid-template-columns:1fr 1fr 1fr}}
+  .excard{
+    background:linear-gradient(160deg,var(--card) 0%,#081b12 100%);
+    border:1px solid var(--line);border-radius:20px;padding:20px;
+    display:flex;flex-direction:column;gap:8px;align-items:flex-start;
   }
-  .pcard h3{font-family:'Oswald',sans-serif;font-size:20px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
-  .pcard p{color:var(--muted);font-size:14.5px}
-  .pcard .em{font-size:26px;margin-bottom:10px;display:block}
+  .excard .de{font-weight:700;font-size:16.5px}
+  .excard .de .vb{color:var(--orange2)}
+  .excard .de .cn{color:var(--teal)}
+  .excard .tr{color:var(--muted);font-size:13.5px}
+  .excard .note{
+    font-size:13px;color:#bcd3c7;background:rgba(47,227,165,.07);
+    border-left:3px solid var(--teal);border-radius:0 10px 10px 0;padding:8px 12px;
+  }
+  .excard .note b{color:var(--orange2)}
+  .pairs{display:flex;flex-direction:column;gap:16px;max-width:680px;margin:0 auto}
+  .pair{
+    background:linear-gradient(160deg,var(--card) 0%,#081b12 100%);
+    border:1px solid var(--line);border-radius:20px;padding:18px 18px 14px;
+  }
+  .phead{
+    font-family:'Caveat',cursive;font-size:24px;font-weight:700;color:var(--orange2);
+    margin-bottom:12px;display:flex;align-items:center;gap:10px;
+  }
+  .phead .pic{font-size:26px}
+  .prow{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px dashed rgba(120,220,180,.12)}
+  .pchip{
+    font-family:'Oswald',sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;
+    padding:5px 10px;border-radius:100px;flex-shrink:0;
+  }
+  .pchip.t{background:rgba(47,227,165,.14);color:var(--teal)}
+  .pchip.o{background:rgba(255,122,31,.16);color:var(--orange2)}
+  .ptxt{font-size:14.5px;font-weight:600;flex:1}
+  .spk.sm{padding:6px 10px;font-size:13px}
+
+  /* ---------- zapomni ---------- */
+  .zap{
+    max-width:640px;margin:0 auto;background:linear-gradient(150deg,#3a230d,#1c0f04);
+    border:1px solid rgba(255,162,69,.4);border-radius:26px;padding:30px 24px;
+  }
+  .zap ul{list-style:none;display:flex;flex-direction:column;gap:14px;margin-bottom:22px}
+  .zap li{display:flex;gap:12px;font-size:16px;line-height:1.5}
+  .zap li .zic{font-size:20px;flex-shrink:0}
+  .zap li b{color:var(--orange2)}
+  .zap li .tl{color:var(--teal);font-weight:800}
+  .zap .mnemo{
+    font-family:'Caveat',cursive;font-size:clamp(24px,5.5vw,30px);font-weight:700;color:var(--orange2);
+    text-align:center;line-height:1.3;border-top:1px dashed rgba(255,162,69,.35);padding-top:20px;
+  }
+  .zap-say{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
 
   /* ---------- theory cards ---------- */
   .tcard{
@@ -252,7 +301,8 @@
   .vgrid{display:grid;grid-template-columns:1fr;gap:14px}
   @media(min-width:560px){.vgrid{grid-template-columns:1fr 1fr}}
   @media(min-width:900px){.vgrid{grid-template-columns:1fr 1fr 1fr}}
-  .vcard{perspective:1000px;height:230px;cursor:pointer}
+  .vcard{perspective:1000px;height:250px;cursor:pointer}
+  .vico{font-size:32px;line-height:1;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
   .vinner{
     position:relative;width:100%;height:100%;transform-style:preserve-3d;
     transition:transform .65s cubic-bezier(.2,.7,.25,1.1);
@@ -467,21 +517,6 @@
   </div>
 </section>
 
-<!-- ================= PERSONAS ================= -->
-<section id="personas">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <h2 class="disp">Этот разбор для тебя, <span class="accent">если ты</span></h2>
-    </div>
-    <div class="grid2">
-      <div class="pcard rv"><span class="em">📚</span><h3>Новичок</h3><p>Услышал obwohl. Услышал trotzdem. Решил, что это одно слово в двух настроениях. Это не так.</p></div>
-      <div class="pcard rv" data-d="1"><span class="em">🌀</span><h3>Вечный A2</h3><p>Правило читал. Три раза. Каша осталась. Потому что правило читал, а глагол не двигал. Сегодня подвигаем.</p></div>
-      <div class="pcard rv" data-d="2"><span class="em">🎤</span><h3>Говорливый</h3><p>Говоришь бегло, ошибаешься уверенно. Глагол ставишь куда бог пошлёт. Бог не учил немецкий. Есть правило.</p></div>
-      <div class="pcard rv" data-d="3"><span class="em">🎯</span><h3>Экзаменщик</h3><p>Через месяц Goethe или TestDaF. В Schreiben нужны коннекторы. Без них — минус баллы. С кашей — тоже минус.</p></div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= THEORY ================= -->
 <section id="sut">
   <div class="wrap">
@@ -497,6 +532,7 @@
         <p class="rule">Открывает придаточное предложение. Придаточное — это вагон. Глагол в этом вагоне едет <b>в самом конце</b>. Всегда. Без исключений. Без настроения.</p>
         <div class="formula">obwohl + кто + что угодно + <b>ГЛАГОЛ</b></div>
         <div class="example">
+          <span class="exic">🥱 → ☕</span>
           <div class="de">Obwohl ich müde bin, trinke ich Kaffee.</div>
           <div class="tr">Хотя я уставший, я пью кофе.</div>
           <button class="spk mt14" data-say="Obwohl ich müde bin, trinke ich Kaffee.">🔊 послушать</button>
@@ -509,6 +545,7 @@
         <p class="rule">Начинает <b>новое главное</b> предложение. Сам встал на первое место — глагол сразу за ним, на втором. Это называется инверсия. Запомнил слово — считай, сдал B1.</p>
         <div class="formula">trotzdem + <b>ГЛАГОЛ</b> + кто + остальное</div>
         <div class="example">
+          <span class="exic">🥱 💪 ☕</span>
           <div class="de">Ich bin müde. Trotzdem trinke ich Kaffee.</div>
           <div class="tr">Я уставший. Несмотря на это, я пью кофе.</div>
           <button class="spk mt14" data-say="Ich bin müde. Trotzdem trinke ich Kaffee.">🔊 послушать</button>
@@ -518,6 +555,99 @@
     <div class="onephrase rv">
       <span class="big"><span class="teal">obwohl</span> тащит глагол в конец.<br><span class="accent">trotzdem</span> ставит его вторым.</span>
       Всё. Это вся разница. Остальное — детали. Детали ниже.
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEEP DIVE ================= -->
+<section id="deep">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2 class="disp">Теперь — <span class="accent">разжуём</span></h2>
+      <div class="script">подробно, но без занудства</div>
+    </div>
+
+    <div class="deep-note rv">
+      <p>Деталей три. Не десять. Три.</p>
+      <p><b>Деталь первая.</b> Obwohl не обязан стоять в начале. Он может прийти и в середину предложения. Придёт — и всё равно утащит глагол в конец своего куска. Такой характер.</p>
+    </div>
+    <div class="exgrid">
+      <div class="excard rv">
+        <span class="exic">🏊 ❄️</span>
+        <div class="de">Obwohl das Wasser kalt <b class="vb">ist</b>, gehen wir schwimmen.</div>
+        <div class="tr">Хотя вода холодная, мы идём плавать.</div>
+        <div class="note">obwohl первый → глагол <b>ist</b> упёрся в запятую. А главное предложение после запятой начинается сразу с глагола: <b>gehen</b>.</div>
+        <button class="spk" data-say="Obwohl das Wasser kalt ist, gehen wir schwimmen.">🔊 послушать</button>
+      </div>
+      <div class="excard rv" data-d="1">
+        <span class="exic">🤝 ⏳</span>
+        <div class="de">Sie hilft mir, obwohl sie wenig Zeit <b class="vb">hat</b>.</div>
+        <div class="tr">Она помогает мне, хотя у неё мало времени.</div>
+        <div class="note">obwohl во второй части → глагол <b>hat</b> доехал до точки. Начало, середина — неважно. Где obwohl, там придаточное. Где придаточное, там глагол в конце.</div>
+        <button class="spk" data-say="Sie hilft mir, obwohl sie wenig Zeit hat.">🔊 послушать</button>
+      </div>
+    </div>
+
+    <div class="deep-note rv">
+      <p><b>Деталь вторая.</b> Trotzdem — тоже не памятник. Он не прибит к первому месту. Может стоять в начале. Может после запятой. Может вообще спрятаться в середину. Но глагол при нём всегда второй. Потому что trotzdem — наречие. Наречие глаголом не командует. Глагол сам знает своё место.</p>
+    </div>
+    <div class="exgrid three">
+      <div class="excard rv">
+        <span class="exic">🌧️ 🚶</span>
+        <div class="de">Es regnet. <b class="cn">Trotzdem</b> <b class="vb">gehen</b> wir spazieren.</div>
+        <div class="tr">Идёт дождь. Тем не менее мы идём гулять.</div>
+        <div class="note">классика: trotzdem первый, глагол — сразу за ним. Инверсия.</div>
+        <button class="spk" data-say="Es regnet. Trotzdem gehen wir spazieren.">🔊 послушать</button>
+      </div>
+      <div class="excard rv" data-d="1">
+        <span class="exic">❄️ 🏊</span>
+        <div class="de">Das Wasser ist kalt, <b class="cn">trotzdem</b> <b class="vb">gehen</b> wir schwimmen.</div>
+        <div class="tr">Вода холодная, несмотря на это мы идём плавать.</div>
+        <div class="note">через запятую — то же самое. Инверсия никуда не делась.</div>
+        <button class="spk" data-say="Das Wasser ist kalt, trotzdem gehen wir schwimmen.">🔊 послушать</button>
+      </div>
+      <div class="excard rv" data-d="2">
+        <span class="exic">📖 💪</span>
+        <div class="de">Ich <b class="vb">lerne</b> <b class="cn">trotzdem</b> Deutsch.</div>
+        <div class="tr">Я всё равно учу немецкий.</div>
+        <div class="note">а тут trotzdem залез в середину. И что глагол? Стоит вторым. Как стоял. Порядок не сломался.</div>
+        <button class="spk" data-say="Ich lerne trotzdem Deutsch.">🔊 послушать</button>
+      </div>
+    </div>
+
+    <div class="deep-note rv">
+      <p><b>Деталь третья.</b> Смысл у них один: что-то мешает, а действие всё равно происходит. Разная только упаковка. Obwohl склеивает всё в одно длинное предложение. Trotzdem режет на два коротких. Одна мысль. Два способа её доставить.</p>
+      <p>Смотри на пары. Слушай обе версии. Разница — только в том, куда едет глагол.</p>
+    </div>
+    <div class="pairs">
+      <div class="pair rv">
+        <div class="phead"><span class="pic">💶</span>Денег немного — а он доволен</div>
+        <div class="prow"><span class="pchip t">obwohl</span><div class="ptxt">Obwohl er nicht so viel Geld hat, ist er zufrieden.</div><button class="spk sm" data-say="Obwohl er nicht so viel Geld hat, ist er zufrieden.">🔊</button></div>
+        <div class="prow"><span class="pchip o">trotzdem</span><div class="ptxt">Er hat nicht so viel Geld. Trotzdem ist er zufrieden.</div><button class="spk sm" data-say="Er hat nicht so viel Geld. Trotzdem ist er zufrieden.">🔊</button></div>
+      </div>
+      <div class="pair rv" data-d="1">
+        <div class="phead"><span class="pic">🎫</span>Билетов нет — а мы едем на концерт</div>
+        <div class="prow"><span class="pchip t">obwohl</span><div class="ptxt">Wir fahren zum Konzert, obwohl wir keine Tickets haben.</div><button class="spk sm" data-say="Wir fahren zum Konzert, obwohl wir keine Tickets haben.">🔊</button></div>
+        <div class="prow"><span class="pchip o">trotzdem</span><div class="ptxt">Wir haben keine Tickets. Trotzdem fahren wir zum Konzert.</div><button class="spk sm" data-say="Wir haben keine Tickets. Trotzdem fahren wir zum Konzert.">🔊</button></div>
+      </div>
+      <div class="pair rv" data-d="2">
+        <div class="phead"><span class="pic">🤒</span>Болею — а иду на работу</div>
+        <div class="prow"><span class="pchip t">obwohl</span><div class="ptxt">Obwohl ich krank bin, gehe ich zur Arbeit.</div><button class="spk sm" data-say="Obwohl ich krank bin, gehe ich zur Arbeit.">🔊</button></div>
+        <div class="prow"><span class="pchip o">trotzdem</span><div class="ptxt">Ich bin krank. Trotzdem gehe ich zur Arbeit.</div><button class="spk sm" data-say="Ich bin krank. Trotzdem gehe ich zur Arbeit.">🔊</button></div>
+      </div>
+      <div class="pair rv" data-d="3">
+        <div class="phead"><span class="pic">🏋️</span>Работы много — а на спорт время есть</div>
+        <div class="prow"><span class="pchip t">obwohl</span><div class="ptxt">Obwohl er viel arbeitet, hat er Zeit für Sport.</div><button class="spk sm" data-say="Obwohl er viel arbeitet, hat er Zeit für Sport.">🔊</button></div>
+        <div class="prow"><span class="pchip o">trotzdem</span><div class="ptxt">Er hat viel Arbeit. Trotzdem findet er Zeit für Sport.</div><button class="spk sm" data-say="Er hat viel Arbeit. Trotzdem findet er Zeit für Sport.">🔊</button></div>
+      </div>
+      <div class="pair rv" data-d="4">
+        <div class="phead"><span class="pic">🇩🇪</span>Живёт в Германии — а говорит редко</div>
+        <div class="prow"><span class="pchip t">obwohl</span><div class="ptxt">Obwohl sie in Deutschland lebt, spricht sie selten Deutsch.</div><button class="spk sm" data-say="Obwohl sie in Deutschland lebt, spricht sie selten Deutsch.">🔊</button></div>
+        <div class="prow"><span class="pchip o">trotzdem</span><div class="ptxt">Sie lebt in Deutschland. Trotzdem spricht sie selten Deutsch.</div><button class="spk sm" data-say="Sie lebt in Deutschland. Trotzdem spricht sie selten Deutsch.">🔊</button></div>
+      </div>
+    </div>
+    <div class="deep-note rv" style="margin-top:30px">
+      <p>Видишь? Мысль одна. Упаковки две. Выбирай по настроению. Немцы делают так же.</p>
     </div>
   </div>
 </section>
@@ -589,21 +719,46 @@
     </div>
 
     <div class="dlg rv">
-      <h4>— диалог №1 · у стойки —</h4>
-      <div class="line" data-say="Der Kaffee ist kalt."><span class="ava">🧔</span><div><div class="de">Der Kaffee ist kalt.</div><div class="ru">Кофе холодный.</div></div><span class="ic">🔊</span></div>
-      <div class="line" data-say="Trotzdem ist er lecker."><span class="ava">👩</span><div><div class="de"><span class="hlo">Trotzdem</span> ist er lecker.</div><div class="ru">Несмотря на это, он вкусный.</div></div><span class="ic">🔊</span></div>
-      <div class="line" data-say="Obwohl er kalt ist?"><span class="ava">🧔</span><div><div class="de"><span class="hl">Obwohl</span> er kalt ist?</div><div class="ru">Хотя он холодный?</div></div><span class="ic">🔊</span></div>
-      <div class="line" data-say="Genau. Kalter Kaffee ist mein Lifestyle."><span class="ava">👩</span><div><div class="de">Genau. Kalter Kaffee ist mein Lifestyle.</div><div class="ru">Именно. Холодный кофе — мой лайфстайл.</div></div><span class="ic">🔊</span></div>
-      <div class="dlg-tip">тапни по реплике — она заговорит</div>
+      <h4>— диалог №1 · у стойки ☕ —</h4>
+      <div class="line" data-say="Der Kaffee ist kalt." data-pitch="0.82"><span class="ava">🧔</span><div><div class="de">Der Kaffee ist kalt.</div><div class="ru">Кофе холодный.</div></div><span class="ic">🔊</span></div>
+      <div class="line" data-say="Trotzdem ist er lecker." data-pitch="1.22"><span class="ava">👩</span><div><div class="de"><span class="hlo">Trotzdem</span> ist er lecker.</div><div class="ru">Несмотря на это, он вкусный.</div></div><span class="ic">🔊</span></div>
+      <div class="line" data-say="Obwohl er kalt ist?" data-pitch="0.82"><span class="ava">🧔</span><div><div class="de"><span class="hl">Obwohl</span> er kalt ist?</div><div class="ru">Хотя он холодный?</div></div><span class="ic">🔊</span></div>
+      <div class="line" data-say="Genau. Kalter Kaffee ist mein Lifestyle." data-pitch="1.22"><span class="ava">👩</span><div><div class="de">Genau. Kalter Kaffee ist mein Lifestyle.</div><div class="ru">Именно. Холодный кофе — мой лайфстайл.</div></div><span class="ic">🔊</span></div>
+      <div style="text-align:center;margin-top:12px"><button class="spk" data-sayall>▶️ весь диалог</button></div>
+      <div class="dlg-tip">тапни по реплике — она заговорит. или запусти весь диалог: у каждого свой голос</div>
     </div>
 
     <div class="dlg rv" data-d="1">
-      <h4>— диалог №2 · на работе —</h4>
-      <div class="line" data-say="Du siehst müde aus."><span class="ava">👨‍💼</span><div><div class="de">Du siehst müde aus.</div><div class="ru">Ты выглядишь уставшим.</div></div><span class="ic">🔊</span></div>
-      <div class="line" data-say="Ich habe drei Stunden geschlafen. Trotzdem bin ich hier."><span class="ava">🧑</span><div><div class="de">Ich habe drei Stunden geschlafen. <span class="hlo">Trotzdem</span> bin ich hier.</div><div class="ru">Я спал три часа. Несмотря на это, я здесь.</div></div><span class="ic">🔊</span></div>
-      <div class="line" data-say="Obwohl du krank bist?"><span class="ava">👨‍💼</span><div><div class="de"><span class="hl">Obwohl</span> du krank bist?</div><div class="ru">Хотя ты болен?</div></div><span class="ic">🔊</span></div>
-      <div class="line" data-say="Obwohl ich krank bin. Dennoch. Trotzdem. Alle drei."><span class="ava">🧑</span><div><div class="de"><span class="hl">Obwohl</span> ich krank bin. Dennoch. <span class="hlo">Trotzdem</span>. Alle drei.</div><div class="ru">Хотя я болен. Всё же. Несмотря на это. Все три.</div></div><span class="ic">🔊</span></div>
+      <h4>— диалог №2 · на работе 💼 —</h4>
+      <div class="line" data-say="Du siehst müde aus." data-pitch="0.85"><span class="ava">👨‍💼</span><div><div class="de">Du siehst müde aus.</div><div class="ru">Ты выглядишь уставшим.</div></div><span class="ic">🔊</span></div>
+      <div class="line" data-say="Ich habe drei Stunden geschlafen. Trotzdem bin ich hier." data-pitch="1.12"><span class="ava">🧑</span><div><div class="de">Ich habe drei Stunden geschlafen. <span class="hlo">Trotzdem</span> bin ich hier.</div><div class="ru">Я спал три часа. Несмотря на это, я здесь.</div></div><span class="ic">🔊</span></div>
+      <div class="line" data-say="Obwohl du krank bist?" data-pitch="0.85"><span class="ava">👨‍💼</span><div><div class="de"><span class="hl">Obwohl</span> du krank bist?</div><div class="ru">Хотя ты болен?</div></div><span class="ic">🔊</span></div>
+      <div class="line" data-say="Obwohl ich krank bin. Dennoch. Trotzdem. Alle drei." data-pitch="1.12"><span class="ava">🧑</span><div><div class="de"><span class="hl">Obwohl</span> ich krank bin. Dennoch. <span class="hlo">Trotzdem</span>. Alle drei.</div><div class="ru">Хотя я болен. Всё же. Несмотря на это. Все три.</div></div><span class="ic">🔊</span></div>
+      <div style="text-align:center;margin-top:12px"><button class="spk" data-sayall>▶️ весь диалог</button></div>
       <div class="dlg-tip">заметь: после trotzdem глагол всегда второй. после obwohl — в конце</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ZAPOMNI ================= -->
+<section id="zapomni">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <h2 class="disp">Запомни — <span class="accent">и всё</span></h2>
+      <div class="script">выжимка. без неё не уходи</div>
+    </div>
+    <div class="zap rv">
+      <ul>
+        <li><span class="zic">⚖️</span><span><span class="tl">obwohl</span> = союз «хотя». Открывает придаточное. Глагол — <b>в конец</b>.</span></li>
+        <li><span class="zic">💪</span><span><b>trotzdem</b> = наречие «несмотря на это». Главное предложение. Глагол — <b>второй</b>. Даже если trotzdem спрятался в середину.</span></li>
+        <li><span class="zic">☔</span><span><b>trotz</b> = предлог + Genitiv. После него существительное, а не предложение: «Trotz des Regens».</span></li>
+        <li><span class="zic">📦</span><span>Смысл один: что-то мешает — а действие происходит. <span class="tl">obwohl</span> склеивает в одно предложение, <b>trotzdem</b> режет на два.</span></li>
+      </ul>
+      <div class="mnemo">obwohl — вагон: глагол в хвосте.<br>trotzdem — паровоз: сам первый, глагол сразу за ним. 🚂</div>
+      <div class="zap-say">
+        <button class="spk" data-say="Obwohl ich müde bin, trinke ich Kaffee.">🔊 вагон</button>
+        <button class="spk" data-say="Ich bin müde. Trotzdem trinke ich Kaffee.">🔊 паровоз</button>
+      </div>
     </div>
   </div>
 </section>
@@ -633,7 +788,7 @@
     </div>
     <div class="ad-story rv">
       <p>У меня есть платформа. Называется <b>Stellas</b>.</p>
-      <p>У Дэна была кофейня. Он её закрыл. У меня платформа. Я её не закрою. Потому что она работает. Как этот разбор, только про весь немецкий. От A0 до C1.</p>
+      <p>Кофейни закрываются. Курсы сгорают. Моя платформа работает. Как этот разбор, только про весь немецкий. От A0 до C1.</p>
       <p>Внутри — не мотивация. Внутри — материал.</p>
     </div>
     <div class="featlist">
@@ -722,7 +877,7 @@
 </main>
 
 <footer>
-  Сделано в стиле Дэна. Дэн, если ты это читаешь — у тебя была кофейня. У нас есть платформа.<br>
+  Сделано короткими предложениями. С любовью к глаголу на своём месте.<br>
   © Stellas · немецкий от A0 до C1 · <a href="https://t.me/stellasdeutsch" target="_blank" rel="noopener">@stellasdeutsch</a>
 </footer>
 
@@ -760,32 +915,71 @@
   });
 })();
 
-/* ============ speech ============ */
+/* ============ speech (живая озвучка) ============ */
 const Speech=(function(){
   let deVoice=null;
+  function rank(v){
+    let s=0;
+    if(/de[-_]DE/i.test(v.lang))s+=4; else if(/^de/i.test(v.lang))s+=2; else return -1;
+    if(/anna|petra|helena|viktor|markus/i.test(v.name))s+=3;
+    if(/google/i.test(v.name))s+=2;
+    if(/enhanced|premium|natural|neural/i.test(v.name))s+=3;
+    return s;
+  }
   function load(){
-    const vs=speechSynthesis.getVoices();
-    deVoice=vs.find(v=>/de[-_]DE/i.test(v.lang)&&/anna|petra|markus|google/i.test(v.name))
-          ||vs.find(v=>/^de/i.test(v.lang))||null;
+    const vs=speechSynthesis.getVoices().filter(v=>rank(v)>=0);
+    vs.sort((a,b)=>rank(b)-rank(a));
+    deVoice=vs[0]||null;
   }
   if('speechSynthesis' in window){load();speechSynthesis.onvoiceschanged=load;}
-  let activeEl=null;
-  function say(text,el){
-    if(!('speechSynthesis' in window)){alert('Твой браузер не умеет говорить. Обнови его. Или открой в Chrome/Safari.');return;}
-    speechSynthesis.cancel();
-    if(activeEl)activeEl.classList.remove('speaking');
+  let activeEl=null, seqToken=0;
+  function clearActive(){if(activeEl){activeEl.classList.remove('speaking');activeEl=null;}}
+  function make(text,opts){
     const u=new SpeechSynthesisUtterance(text);
-    u.lang='de-DE';u.rate=0.92;
+    u.lang='de-DE';
+    /* короткие слова — медленно и чётко, фразы — в живом темпе, чуть разный питч, чтобы не звучало роботом */
+    u.rate=opts.rate ?? (text.length<14?0.8:1.0);
+    u.pitch=opts.pitch ?? (0.98+Math.random()*0.1);
     if(deVoice)u.voice=deVoice;
+    return u;
+  }
+  function say(text,el,opts={}){
+    if(!('speechSynthesis' in window)){alert('Твой браузер не умеет говорить. Обнови его. Или открой в Chrome/Safari.');return;}
+    seqToken++;speechSynthesis.cancel();clearActive();
+    const u=make(text,opts);
     if(el){el.classList.add('speaking');activeEl=el;
       u.onend=u.onerror=()=>{el.classList.remove('speaking');if(activeEl===el)activeEl=null;};}
     speechSynthesis.speak(u);
   }
-  return {say};
+  /* диалог целиком: реплики по очереди, у каждого собеседника свой голосовой «характер» */
+  function sequence(items,doneEl){
+    if(!('speechSynthesis' in window))return;
+    const my=++seqToken;speechSynthesis.cancel();clearActive();
+    let i=0;
+    function next(){
+      if(my!==seqToken)return;
+      if(i>=items.length){if(doneEl)doneEl.classList.remove('speaking');return;}
+      const it=items[i++];
+      const u=make(it.text,{pitch:it.pitch,rate:1.0});
+      if(it.el){it.el.classList.add('speaking');u.onend=u.onerror=()=>{it.el.classList.remove('speaking');setTimeout(next,220);};}
+      else{u.onend=u.onerror=()=>setTimeout(next,220);}
+      speechSynthesis.speak(u);
+    }
+    if(doneEl)doneEl.classList.add('speaking');
+    next();
+  }
+  return {say,sequence};
 })();
 document.addEventListener('click',e=>{
+  const all=e.target.closest('[data-sayall]');
+  if(all){
+    const dlg=all.closest('.dlg');
+    const items=[...dlg.querySelectorAll('.line')].map(l=>({text:l.dataset.say,el:l,pitch:+l.dataset.pitch||1}));
+    Speech.sequence(items,all);
+    return;
+  }
   const b=e.target.closest('[data-say]');
-  if(b){Speech.say(b.dataset.say,b);}
+  if(b){Speech.say(b.dataset.say,b,{pitch:b.dataset.pitch?+b.dataset.pitch:undefined});}
 });
 
 /* ============ tilt cards ============ */
@@ -890,15 +1084,15 @@ document.querySelectorAll('.tilt').forEach(card=>{
 /* ============ vocab cards ============ */
 (function(){
   const WORDS=[
-    {de:'obwohl',ipa:'[opˈvoːl]',tr:'хотя',ex:'Obwohl es regnet, gehe ich raus.',ru:'Хотя идёт дождь, я выхожу.'},
-    {de:'trotzdem',ipa:'[ˈtʁɔtsdeːm]',tr:'несмотря на это',ex:'Es regnet. Trotzdem gehe ich raus.',ru:'Идёт дождь. Несмотря на это, я выхожу.'},
-    {de:'dennoch',ipa:'[ˈdɛnɔx]',tr:'всё же, тем не менее',ex:'Der Plan war riskant. Dennoch hat er funktioniert.',ru:'План был рискованный. И всё же он сработал.'},
-    {de:'trotz',ipa:'[tʁɔts]',tr:'несмотря на (+ Genitiv)',ex:'Trotz des Regens gehe ich raus.',ru:'Несмотря на дождь, я выхожу.'},
-    {de:'obgleich',ipa:'[opˈɡlaɪ̯ç]',tr:'хотя (книжный брат obwohl)',ex:'Obgleich er reich ist, lebt er bescheiden.',ru:'Хотя он богат, живёт он скромно.'},
-    {de:'müde',ipa:'[ˈmyːdə]',tr:'уставший',ex:'Ich bin müde. Trotzdem arbeite ich.',ru:'Я уставший. Несмотря на это, работаю.'},
-    {de:'verschlafen',ipa:'[fɛɐ̯ˈʃlaːfn̩]',tr:'проспать',ex:'Obwohl ich verschlafen habe, kam ich pünktlich.',ru:'Хотя я проспал, пришёл вовремя.'},
-    {de:'die Ausrede',ipa:'[ˈaʊ̯sˌʁeːdə]',tr:'отговорка',ex:'Obwohl seine Ausrede gut war, glaubte ihm niemand.',ru:'Хотя отговорка была хороша, никто не поверил.'},
-    {de:'der Regen',ipa:'[ˈʁeːɡn̩]',tr:'дождь',ex:'Der Regen hört nicht auf. Trotzdem lächle ich.',ru:'Дождь не кончается. Несмотря на это, я улыбаюсь.'}
+    {ic:'⚖️',de:'obwohl',ipa:'[opˈvoːl]',tr:'хотя',ex:'Obwohl es regnet, gehe ich raus.',ru:'Хотя идёт дождь, я выхожу.'},
+    {ic:'💪',de:'trotzdem',ipa:'[ˈtʁɔtsdeːm]',tr:'несмотря на это',ex:'Es regnet. Trotzdem gehe ich raus.',ru:'Идёт дождь. Несмотря на это, я выхожу.'},
+    {ic:'🎩',de:'dennoch',ipa:'[ˈdɛnɔx]',tr:'всё же, тем не менее',ex:'Der Plan war riskant. Dennoch hat er funktioniert.',ru:'План был рискованный. И всё же он сработал.'},
+    {ic:'☔',de:'trotz',ipa:'[tʁɔts]',tr:'несмотря на (+ Genitiv)',ex:'Trotz des Regens gehe ich raus.',ru:'Несмотря на дождь, я выхожу.'},
+    {ic:'📜',de:'obgleich',ipa:'[opˈɡlaɪ̯ç]',tr:'хотя (книжный брат obwohl)',ex:'Obgleich er reich ist, lebt er bescheiden.',ru:'Хотя он богат, живёт он скромно.'},
+    {ic:'🥱',de:'müde',ipa:'[ˈmyːdə]',tr:'уставший',ex:'Ich bin müde. Trotzdem arbeite ich.',ru:'Я уставший. Несмотря на это, работаю.'},
+    {ic:'⏰',de:'verschlafen',ipa:'[fɛɐ̯ˈʃlaːfn̩]',tr:'проспать',ex:'Obwohl ich verschlafen habe, kam ich pünktlich.',ru:'Хотя я проспал, пришёл вовремя.'},
+    {ic:'🤥',de:'die Ausrede',ipa:'[ˈaʊ̯sˌʁeːdə]',tr:'отговорка',ex:'Obwohl seine Ausrede gut war, glaubte ihm niemand.',ru:'Хотя отговорка была хороша, никто не поверил.'},
+    {ic:'🌧️',de:'der Regen',ipa:'[ˈʁeːɡn̩]',tr:'дождь',ex:'Der Regen hört nicht auf. Trotzdem lächle ich.',ru:'Дождь не кончается. Несмотря на это, я улыбаюсь.'}
   ];
   const grid=document.getElementById('vgrid');
   WORDS.forEach((w,i)=>{
@@ -907,13 +1101,14 @@ document.querySelectorAll('.tilt').forEach(card=>{
     c.innerHTML=`
       <div class="vinner">
         <div class="vface vfront">
+          <div class="vico">${w.ic}</div>
           <div class="vword">${w.de}</div>
           <div class="vipa">${w.ipa}</div>
-          <button class="spk" data-say="${w.de.replace('die ','die ').replace('der ','der ')}">🔊 слово</button>
+          <button class="spk" data-say="${w.de}">🔊 слово</button>
           <div class="vhint">нажми — перевод</div>
         </div>
         <div class="vface vback">
-          <div class="vtr">${w.tr}</div>
+          <div class="vtr">${w.ic} ${w.tr}</div>
           <div class="vex">${w.ex}<div class="ru">${w.ru}</div></div>
           <button class="spk" data-say="${w.ex}">🔊 пример</button>
         </div>
@@ -936,11 +1131,12 @@ document.querySelectorAll('.tilt').forEach(card=>{
     {pre:'',gap:true,post:' des Regens spielen die Kinder draußen.',opts:['Obwohl','Trotzdem','Trotz'],a:2},
     {pre:'Er ist müde, ',gap:true,post:' arbeitet er weiter.',opts:['obwohl','trotzdem'],a:1},
     {pre:'',gap:true,post:' ich müde bin, gehe ich ins Gym.',opts:['Obwohl','Trotzdem'],a:0},
-    {pre:'Der Kaffee war kalt. ',gap:true,post:' habe ich ihn getrunken.',opts:['Obwohl','Trotzdem','Dennoch auch ок, но выбери из правил выше'],a:1}
+    {pre:'Der Kaffee war kalt. ',gap:true,post:' habe ich ihn getrunken.',opts:['Obwohl','Trotzdem'],a:1},
+    {pre:'Ich lerne ',gap:true,post:' Deutsch. (в середине предложения)',opts:['obwohl','trotzdem'],a:1},
+    {pre:'Sie hilft mir, ',gap:true,post:' sie wenig Zeit hat.',opts:['obwohl','trotzdem'],a:0}
   ];
-  Q[5].opts=['Obwohl','Trotzdem'];
-  const GOOD=['Верно. Красиво. Дальше.','Так. Глагол доехал. Едем.','Точно. Носитель бы кивнул. По-настоящему.'];
-  const BAD=['Мимо. Бывает. Смотри, где глагол.','Нет. Спокойно. Правило выше.','Не то. Карточки выше не кусаются. Перечитай.'];
+  const GOOD=['Верно. Красиво. Дальше.','Так. Глагол доехал. Едем.','Точно. Носитель бы кивнул. По-настоящему.','Да. Паровоз узнал. Едем.'];
+  const BAD=['Мимо. Бывает. Смотри, где глагол.','Нет. Спокойно. Правило выше.','Не то. Карточки выше не кусаются. Перечитай.','Мимо. Вагон или паровоз? Подумай.'];
   const wrap=document.getElementById('qwrap');
   let score=0,done=0;
   Q.forEach((q,qi)=>{
@@ -971,9 +1167,9 @@ document.querySelectorAll('.tilt').forEach(card=>{
     const r=document.getElementById('qresult');
     document.getElementById('qscore').textContent=score+'/'+Q.length;
     const m=document.getElementById('qmsg');
-    if(score===Q.length)m.textContent='Идеально. Можешь идти пугать носителей. Они будут кивать. Теперь — с уважением.';
-    else if(score>=4)m.textContent='Хорошо. Пара пробелов. Пробелы лечатся. Чем лечатся — написано ниже.';
-    else m.textContent='Каша. Но каша лечится. Пролистай выше ещё раз. Потом возвращайся. Мы подождём.';
+    if(score===Q.length)m.textContent='Идеально. Тема понята. Вагон — в хвост, паровоз — вперёд. Можешь идти пугать носителей. Они будут кивать. Теперь — с уважением.';
+    else if(score>=Q.length-2)m.innerHTML='Хорошо. Пара пробелов. Пробелы лечатся: глянь блок <a href="#zapomni" style="color:var(--orange2)">«Запомни»</a> — там вся тема в четырёх строчках.';
+    else m.innerHTML='Каша. Но каша лечится. Пролистай к блоку <a href="#zapomni" style="color:var(--orange2)">«Запомни»</a>. Потом возвращайся. Мы подождём.';
     r.classList.add('show');
     r.scrollIntoView({behavior:'smooth',block:'center'});
   }
